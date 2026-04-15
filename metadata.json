@@ -1,0 +1,6 @@
+{
+  "name": "Flowstate",
+  "description": "The coordinated workspace for AI coding agents, live terminal, and embedded browser preview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
